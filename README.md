@@ -29,13 +29,13 @@ python3 build_samples.py
 python3 test_packages.py
 ```
 
-离线通过不代表 iOS 安装或渲染通过。校验器不完整解码 PNG，也不替代 App 的完整 ZIP 检查。不要使用来源不明的素材或包；必须实际导入验收。实际支持以安装的 App 版本为准。
+离线通过不代表 iOS 安装或渲染通过。校验器不完整解码 PNG，也不替代 App 的完整 ZIP 检查。用户提供的素材可以直接用于制作，也可以按需要裁切、合成、转换；不要求原创重绘。创作工具不限，只有最终导入包必须符合 FORMAT.md。实际视觉效果以安装的 App 版本及导入结果为准。
 
 ## 授权
 
 本工具包保留版权，不采用 MIT 等通用开源许可证。
 
-允许个人及其委托的 AI 阅读、复制到本地工作环境、运行本工具，并按规范制作供个人使用的 Écrin 美化包。为制作美化包所必需的本地调整亦在此许可范围内。此许可不转让工具包的版权，不授予对工具包本身及示例素材的独立再分发、公开改版或商业使用权；GitHub 平台条款赋予的权利不受影响。自行原创的美化包素材不因使用本工具而改变其权属。
+允许个人及其委托的 AI 阅读、复制到本地工作环境、运行本工具，并按规范制作供个人使用的 Écrin 美化包。为制作美化包所必需的本地调整亦在此许可范围内。此许可不转让工具包的版权，不授予对工具包本身及示例素材的独立再分发、公开改版或商业使用权；GitHub 平台条款赋予的权利不受影响。美化包所用的用户自有或获授权素材不因使用本工具而改变其权属。本授权条款针对工具包本身及随附示例，不是对用户提供的主题素材或审美的额外限制。
 
 All rights reserved except as expressly permitted above and under applicable law or platform terms. Personal users and their AI assistants may read, locally copy, run and adapt the toolkit as necessary to create personal Écrin appearance packs. No general open-source or commercial redistribution license is granted for the toolkit or bundled sample artwork.
 

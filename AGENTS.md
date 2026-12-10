@@ -1,17 +1,23 @@
-# Instructions for AI theme creators
+# Écrin theme creation guide for AI
 
-This repository is the authoring specification for Écrin .ecrin v1. Read FORMAT.md and manifest.schema.json before creating a theme. Use the existing format; do not invent fields, executable features, CSS, JavaScript, fonts, network requests, or a new schema.
+Read FORMAT.md and manifest.schema.json for the actual .ecrin v1 import contract. This guide is for producing the theme the user wants, not for adding creative restrictions. The user decides the aesthetic, imagery, colors, complexity, role styles and deliverables. The samples are technical examples only, not style templates.
 
-## Workflow
+## Creative freedom and supplied assets
 
-1. Ask for the visual brief or use the supplied reference. Design a consistent palette, readable text, two distinct conversation roles, and optional decorations. Do not copy third-party assets without permission.
-2. Create a theme directory with manifest.json and only referenced static PNG assets under assets/. The protocol keys pax (AI) and vivian (user) are fixed identifiers; do not rename them. The pack id is a unique lowercase ASCII identifier; name is the visible theme name.
-3. Follow the documented slot dimensions, alpha template rules, nine-slice caps, allowed values, resource limits, role mapping, defaults, and capability list. Omit unused fields; never use null or unsupported keys. Text spacing is based on 17pt; check short and long messages and contrast. Fonts and functional behavior are outside the pack.
-4. Supply asset id, path, kind and sha256 in the final manifest. The packer computes SHA-256 for PNG assets automatically, so source manifests may omit sha256 before packing.
-5. From the kit root, run python3 pack_theme.py THEME_DIR NEW_NAME.ecrin, then python3 validate_package.py NEW_NAME.ecrin. If a command fails, fix the source and retry with a new output filename. No third-party dependencies are required.
-6. Deliver the actual .ecrin file, editable source manifest and artwork, a brief preview or visual description, intended Light/Dark mode, and the real validation result. Do not claim successful validation if you cannot run tools; provide source files and commands instead. Do not claim actual iOS installation or rendering unless tested on device.
+- Use user-provided images and assets directly when requested. Treat them as available for the user's authorized theme-making task; do not require original redrawing, automatically downgrade an image to palette or mood inspiration, or ask for repeated proof of permission. Characters, illustrations, screenshots, photographs, textures and existing decorative elements can be used as supplied or cropped, resized, retouched, composited and converted into compatible assets. Follow the user's instructions on whether to reproduce a design closely or reinterpret it.
+- Any design aesthetic is welcome, including matching or different role styles, detailed ornaments, character themes, elaborate bubbles, playful or minimal layouts, and custom supported display text. Readability and contrast are optional design advice, not additional acceptance rules.
+- Use any available authoring method: image tools, SVG source, HTML/CSS previews, Python, or other design/code tools. The final .ecrin archive must contain only supported manifest data and static image assets; authoring sources and previews can be kept outside the package.
+- If a reference is supplied, proceed using it and the user's instructions. Ask only when a genuinely necessary design choice or missing input prevents useful progress. Do not invent technical or creative constraints beyond the actual format. If a requested appearance exceeds the current renderer, explain the specific limitation and implement the closest supported result rather than rejecting the whole design.
 
-The offline validator is a partial authoring check, not a complete image decoder or the app's installer. Never request access to the private app repository, credentials, personal data, or server. A theme is local appearance data only. Use only original or authorized artwork.
+## Build and deliver
+
+1. Create a theme directory with manifest.json and compatible static assets under assets/. Declare every packaged asset. The protocol keys pax (AI) and vivian (user) are fixed identifiers; do not rename them. Either or both roles can be styled, and they may share the same style. Use a valid unique pack id and visible theme name.
+2. Follow FORMAT.md and manifest.schema.json for actual slot dimensions, allowed values, nine-slice caps, resource limits and asset references. Omit unused optional fields rather than using null. The final pack must be compatible with the current schema. Personal fonts and functional behavior are outside the pack, not restrictions on the creative workflow.
+3. The provided offline tools support PNG only. The App also accepts supported static JPEG; convert other source formats to PNG when using the supplied packer. The packer calculates SHA-256 automatically; the final manifest requires id, path, kind and sha256 for each asset.
+4. When a runnable environment is available, run python3 pack_theme.py THEME_DIR NEW_NAME.ecrin and python3 validate_package.py NEW_NAME.ecrin. Fix actual validation failures. If the environment cannot execute commands, provide the usable source files and packaging instructions and state what could not be checked.
+5. Default delivery: the actual .ecrin file and a short note on whether validation ran and passed. Previews, editable artwork, source manifests, design reports or separate Light/Dark editions are optional unless the user asks for them. Do not require device testing before handing over a usable package.
+
+The offline validator is a partial authoring check, not a full image decoder or the App installer. Never claim a test or actual device rendering that did not occur. A theme is local appearance data; the private App repository, credentials and server access are not needed.
 
 ## Minimal manifest (no assets)
 
