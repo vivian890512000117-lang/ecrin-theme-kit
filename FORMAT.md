@@ -38,14 +38,14 @@ PYTHONDONTWRITEBYTECODE=1 python3 test_packages.py
 | 根必填 | capabilities:string[] | 不重复的已知需求能力：bubble、typography、avatar、header、composer、icons、copy、wallpaper、waiting；未知值拒绝；schema1不支持任意扩展 |
 | 根必填 | assets:Asset[] | 最多23项；每项id、path、kind、sha256必填。id为1–48位ASCII字母/数字/下划线/连字符；path见上；sha256为实际文件64位小写hex；id和path均唯一 |
 | 根 | pax、vivian:Role | 双方独立；pax 为 AI 方，vivian 为用户方，均为固定协议键而非显示昵称；Role仅bubble、avatar。未指定角色保持现有角色外观 |
-| 根 | header、composer:Region | 展开固定顶栏、输入区的有限背景。header只作用于展开固定顶栏；悬浮三个按钮/胶囊、Search/Select不套主题 |
+| 根 | header、composer:Region | `header` 作用于展开的固定顶栏。Build21 的 `composer` 背景覆盖输入区。Build22 候选将 `header` 背景下沿渐隐，并将 `composer` 的填充、图像和装饰裁在悬浮输入框轮廓内。悬浮顶栏按钮、胶囊、Search 和 Select 延续原生外观 |
 | 根 | input:Input | 输入容器样式，不改键盘、引用/附件、面板、发送动作或居中行为 |
 | 根 | palette:Palette | 辅助配色，字段见下 |
 | 根 | copy:Copy | 有限本地显示槽位，字段见下 |
 | 根 | icons:object | 有限槽位→icon素材id；未指定使用原SF Symbol及无障碍名称 |
 | 根 | wallpaper:string | kind=wallpaper的asset.id；自选聊天壁纸优先，即使其暂不可读也不以包壁纸冒充 |
 | 根 | waitingImage:string | kind=waiting；优先于waitingText；两者均缺省使用原三点呼吸 |
-| 根 | bubbleSpacing:number | 同轮间距0–12pt（17pt基准），缺省原4pt |
+| 根 | bubbleSpacing:number | 同轮间距 0–12pt（17pt 基准）。省略时 Build21 使用 4pt，Build22 候选使用 2pt。显式设置优先 |
 | 根 | turnSpacing:number | 轮次间距8–24pt（17pt基准），缺省原18pt |
 | Bubble | text:string | 该角色正文色；不改原文、literal或链接语义，缺省原primary |
 | Bubble | fill:Fill | colors为1–3个颜色；opacity为0–1（缺省1），direction为horizontal/vertical/diagonal（缺省diagonal）；1色是纯色；多色等距线性渐变 |
@@ -62,7 +62,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 test_packages.py
 | Avatar | shape、frame | circle/roundedSquare（圆角8pt）；frame引用kind=frame。框在现有28pt头像区内，素材透明中间须自行留空；不改头像图片/位置/开关 |
 | Region | fill、image、decoration | Fill同上；image(kind=background)居中铺满裁至原容器；decoration(kind=decoration)右上32×16pt。只做背景层、不命中、不参与动作 |
 | Input | fill、text、corner、stroke、strokeWidth | Fill、输入文字色、0–24pt圆角、描边颜色及0–2pt线宽；缺省原glass/24pt，不改个人字号与输入内容 |
-| Palette | thought、usage、quote、timestamp、waiting、icons | 均为颜色；Thought标题与现有阅读正文、用量摘要、引用、聊天日期、等待点/文字、有限图标。未知来源/费用/错误语义不改 |
+| Palette | thought、usage、quote、timestamp、waiting、icons | `thought` 在 Build21 可为 Thought 入口和阅读正文着色。Build22 候选将它用于入口和阅读页标题，阅读正文跟随原生日夜主文字色。其余颜色依次用于用量摘要、引用、聊天日期、等待点或文字、有限图标 |
 | Copy | thinkingTitle | 最多24字符，省略时保留 App 默认标题；只替换Thought展示标题 |
 | Copy | composerPlaceholder | 最多48字符，省略时保留 App 默认占位文案；跟随个人字体 |
 | Copy | waitingText | 最多32字符，可选；无waitingImage时显示；不伪造状态/进度 |
