@@ -33,4 +33,9 @@ python3 test_packages.py
 
 ## 授权
 
-当前为私有发布准备稿，授权条款待所有者确认；不代表已开放再分发、修改或商业使用许可。
+本工具包保留版权，不采用 MIT 等通用开源许可证。
+
+允许个人及其委托的 AI 阅读、复制到本地工作环境、运行本工具，并按规范制作供个人使用的 Écrin 美化包。为制作美化包所必需的本地调整亦在此许可范围内。此许可不转让工具包的版权，不授予对工具包本身及示例素材的独立再分发、公开改版或商业使用权；GitHub 平台条款赋予的权利不受影响。自行原创的美化包素材不因使用本工具而改变其权属。
+
+All rights reserved except as expressly permitted above and under applicable law or platform terms. Personal users and their AI assistants may read, locally copy, run and adapt the toolkit as necessary to create personal Écrin appearance packs. No general open-source or commercial redistribution license is granted for the toolkit or bundled sample artwork.
+
