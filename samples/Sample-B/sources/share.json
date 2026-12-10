@@ -1,0 +1,75 @@
+{
+  "size": [
+    64,
+    64
+  ],
+  "background": "#00000000",
+  "shapes": [
+    {
+      "type": "line",
+      "args": [
+        32,
+        10,
+        32,
+        40,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        22,
+        20,
+        32,
+        10,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        32,
+        10,
+        42,
+        20,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        15,
+        31,
+        15,
+        49,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        15,
+        49,
+        49,
+        49,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        49,
+        31,
+        49,
+        49,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    }
+  ]
+}

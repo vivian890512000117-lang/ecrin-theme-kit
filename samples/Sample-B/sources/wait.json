@@ -1,0 +1,30 @@
+{
+  "size": [
+    64,
+    64
+  ],
+  "background": "#00000000",
+  "shapes": [
+    {
+      "type": "ring",
+      "args": [
+        32,
+        32,
+        18,
+        2
+      ],
+      "color": "#AFAFAFFF"
+    },
+    {
+      "type": "line",
+      "args": [
+        20,
+        32,
+        44,
+        32,
+        2
+      ],
+      "color": "#AFAFAFFF"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "id": "engineering.sample-b.v1",
+  "name": "Sample B",
+  "capabilities": [
+    "bubble",
+    "typography",
+    "avatar",
+    "header",
+    "composer",
+    "icons",
+    "copy",
+    "waiting"
+  ],
+  "pax": {
+    "bubble": {
+      "text": "#EEEEEE",
+      "fill": {
+        "colors": [
+          "#333438"
+        ],
+        "opacity": 0.95
+      },
+      "corners": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "tail": "none",
+      "firstDecoration": "ribbon",
+      "nextDecoration": "ribbon-next"
+    },
+    "avatar": {
+      "shape": "circle",
+      "frame": "frame"
+    }
+  },
+  "vivian": {
+    "bubble": {
+      "text": "#EEEEEE",
+      "fill": {
+        "colors": [
+          "#45464B",
+          "#37383C",
+          "#45464B"
+        ],
+        "direction": "diagonal"
+      },
+      "corners": [
+        10,
+        10,
+        3,
+        10
+      ],
+      "tail": "triangle",
+      "firstDecoration": "ribbon",
+      "nextDecoration": "ribbon-next"
+    },
+    "avatar": {
+      "shape": "roundedSquare",
+      "frame": "frame"
+    }
+  },
+  "header": {
+    "fill": {
+      "colors": [
+        "#25262A"
+      ]
+    },
+    "image": "background",
+    "decoration": "ribbon"
+  },
+  "composer": {
+    "fill": {
+      "colors": [
+        "#25262A"
+      ],
+      "opacity": 0.95
+    },
+    "decoration": "ribbon-next"
+  },
+  "input": {
+    "fill": {
+      "colors": [
+        "#333438"
+      ]
+    },
+    "text": "#EEEEEE",
+    "corner": 16,
+    "stroke": "#62636A",
+    "strokeWidth": 1
+  },
+  "palette": {
+    "thought": "#95969D",
+    "usage": "#95969D",
+    "quote": "#ACADB3",
+    "timestamp": "#95969D",
+    "waiting": "#B8B8BE",
+    "icons": "#B8B8BE"
+  },
+  "copy": {
+    "thinkingTitle": "片刻思索",
+    "composerPlaceholder": "写下此刻",
+    "waitingText": "稍候"
+  },
+  "waitingImage": "wait",
+  "icons": {
+    "copy": "copy",
+    "share": "share",
+    "send": "send",
+    "more": "more"
+  },
+  "bubbleSpacing": 6,
+  "turnSpacing": 18,
+  "assets": [
+    {
+      "id": "background",
+      "path": "assets/background.png",
+      "kind": "background"
+    },
+    {
+      "id": "copy",
+      "path": "assets/copy.png",
+      "kind": "icon"
+    },
+    {
+      "id": "frame",
+      "path": "assets/frame.png",
+      "kind": "frame"
+    },
+    {
+      "id": "more",
+      "path": "assets/more.png",
+      "kind": "icon"
+    },
+    {
+      "id": "ribbon-next",
+      "path": "assets/ribbon-next.png",
+      "kind": "decoration"
+    },
+    {
+      "id": "ribbon",
+      "path": "assets/ribbon.png",
+      "kind": "decoration"
+    },
+    {
+      "id": "send",
+      "path": "assets/send.png",
+      "kind": "icon"
+    },
+    {
+      "id": "share",
+      "path": "assets/share.png",
+      "kind": "icon"
+    },
+    {
+      "id": "wait",
+      "path": "assets/wait.png",
+      "kind": "waiting"
+    }
+  ]
+}

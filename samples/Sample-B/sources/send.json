@@ -1,0 +1,42 @@
+{
+  "size": [
+    64,
+    64
+  ],
+  "background": "#00000000",
+  "shapes": [
+    {
+      "type": "line",
+      "args": [
+        32,
+        13,
+        32,
+        50,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        17,
+        28,
+        32,
+        13,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    },
+    {
+      "type": "line",
+      "args": [
+        32,
+        13,
+        47,
+        28,
+        3
+      ],
+      "color": "#B8B8B8FF"
+    }
+  ]
+}

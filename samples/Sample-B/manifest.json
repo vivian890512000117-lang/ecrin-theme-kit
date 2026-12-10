@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "engineering.sample-b.v1",
+  "name": "Sample B",
+  "capabilities": [
+    "bubble",
+    "typography",
+    "avatar",
+    "header",
+    "composer",
+    "icons",
+    "copy",
+    "waiting"
+  ],
+  "pax": {
+    "bubble": {
+      "text": "#EEEEEE",
+      "fill": {
+        "colors": [
+          "#333438"
+        ],
+        "opacity": 0.95
+      },
+      "corners": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "tail": "none",
+      "firstDecoration": "ribbon",
+      "nextDecoration": "ribbon-next"
+    },
+    "avatar": {
+      "shape": "circle",
+      "frame": "frame"
+    }
+  },
+  "vivian": {
+    "bubble": {
+      "text": "#EEEEEE",
+      "fill": {
+        "colors": [
+          "#45464B",
+          "#37383C",
+          "#45464B"
+        ],
+        "direction": "diagonal"
+      },
+      "corners": [
+        10,
+        10,
+        3,
+        10
+      ],
+      "tail": "triangle",
+      "firstDecoration": "ribbon",
+      "nextDecoration": "ribbon-next"
+    },
+    "avatar": {
+      "shape": "roundedSquare",
+      "frame": "frame"
+    }
+  },
+  "header": {
+    "fill": {
+      "colors": [
+        "#25262A"
+      ]
+    },
+    "image": "background",
+    "decoration": "ribbon"
+  },
+  "composer": {
+    "fill": {
+      "colors": [
+        "#25262A"
+      ],
+      "opacity": 0.95
+    },
+    "decoration": "ribbon-next"
+  },
+  "input": {
+    "fill": {
+      "colors": [
+        "#333438"
+      ]
+    },
+    "text": "#EEEEEE",
+    "corner": 16,
+    "stroke": "#62636A",
+    "strokeWidth": 1
+  },
+  "palette": {
+    "thought": "#95969D",
+    "usage": "#95969D",
+    "quote": "#ACADB3",
+    "timestamp": "#95969D",
+    "waiting": "#B8B8BE",
+    "icons": "#B8B8BE"
+  },
+  "copy": {
+    "thinkingTitle": "片刻思索",
+    "composerPlaceholder": "写下此刻",
+    "waitingText": "稍候"
+  },
+  "waitingImage": "wait",
+  "icons": {
+    "copy": "copy",
+    "share": "share",
+    "send": "send",
+    "more": "more"
+  },
+  "bubbleSpacing": 6,
+  "turnSpacing": 18,
+  "assets": [
+    {
+      "id": "background",
+      "path": "assets/background.png",
+      "kind": "background",
+      "sha256": "7c332cd9c85762bea53b74cd24dccdffa32424cdc2d35c2ae6ce951828f01908"
+    },
+    {
+      "id": "copy",
+      "path": "assets/copy.png",
+      "kind": "icon",
+      "sha256": "ade9b8366eb26984b138c24f2bd34708151ca2ee1ae7b9dde4752523f21aa8d0"
+    },
+    {
+      "id": "frame",
+      "path": "assets/frame.png",
+      "kind": "frame",
+      "sha256": "332d7897157d7437948877947fd52c87184944edf3595294ed148ed530349ca1"
+    },
+    {
+      "id": "more",
+      "path": "assets/more.png",
+      "kind": "icon",
+      "sha256": "592405432af51846697d7b2eff86bf2412298c1fac6ac24d995cce21f6d2fb7f"
+    },
+    {
+      "id": "ribbon-next",
+      "path": "assets/ribbon-next.png",
+      "kind": "decoration",
+      "sha256": "d7bc4745215617fbab57b6629bdab81343c30c8b7206732daf31f942eeb0c1e3"
+    },
+    {
+      "id": "ribbon",
+      "path": "assets/ribbon.png",
+      "kind": "decoration",
+      "sha256": "fe4d5b8e1b4307ebd7db671db276d87db7226c17401f84e244732bbbafc286b8"
+    },
+    {
+      "id": "send",
+      "path": "assets/send.png",
+      "kind": "icon",
+      "sha256": "67b09414806d6987508483e522a6a2959de6f8d4f40af55a1355a80ea8e2003d"
+    },
+    {
+      "id": "share",
+      "path": "assets/share.png",
+      "kind": "icon",
+      "sha256": "48055676d631704a88bbc60ade5f8b025cdedf04a317ae90c4b57afc48c12b3d"
+    },
+    {
+      "id": "wait",
+      "path": "assets/wait.png",
+      "kind": "waiting",
+      "sha256": "751ed5517013d1ac3bd64a181c75b235a29c5c7d881578d6dc5e432f684f6c96"
+    }
+  ]
+}

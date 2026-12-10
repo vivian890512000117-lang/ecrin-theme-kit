@@ -1,0 +1,59 @@
+{
+  "size": [
+    64,
+    64
+  ],
+  "background": "#F0F0EDFF",
+  "shapes": [
+    {
+      "type": "rect",
+      "args": [
+        0,
+        0,
+        64,
+        2
+      ],
+      "color": "#B7B7B3FF"
+    },
+    {
+      "type": "rect",
+      "args": [
+        0,
+        62,
+        64,
+        64
+      ],
+      "color": "#B7B7B3FF"
+    },
+    {
+      "type": "rect",
+      "args": [
+        0,
+        0,
+        2,
+        64
+      ],
+      "color": "#B7B7B3FF"
+    },
+    {
+      "type": "rect",
+      "args": [
+        62,
+        0,
+        64,
+        64
+      ],
+      "color": "#B7B7B3FF"
+    },
+    {
+      "type": "rect",
+      "args": [
+        5,
+        5,
+        59,
+        6
+      ],
+      "color": "#FFFFFFFF"
+    }
+  ]
+}

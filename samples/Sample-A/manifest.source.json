@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "engineering.sample-a.v1",
+  "name": "Sample A",
+  "capabilities": [
+    "bubble",
+    "typography",
+    "wallpaper"
+  ],
+  "pax": {
+    "bubble": {
+      "text": "#30302F",
+      "fill": {
+        "colors": [
+          "#F4F4F1",
+          "#E4E4E0"
+        ],
+        "direction": "vertical",
+        "opacity": 1
+      },
+      "corners": [
+        12,
+        12,
+        12,
+        4
+      ],
+      "stroke": "#C0C0BB",
+      "strokeWidth": 1,
+      "shadow": {
+        "color": "#808080",
+        "radius": 2,
+        "x": 0,
+        "y": 1
+      },
+      "highlight": "#FFFFFF",
+      "tail": "current",
+      "kerning": 0.2,
+      "lineSpacing": 3,
+      "horizontalPadding": 14,
+      "verticalPadding": 8
+    }
+  },
+  "vivian": {
+    "bubble": {
+      "text": "#30302F",
+      "fill": {
+        "colors": [
+          "#F0F0ED"
+        ],
+        "opacity": 1
+      },
+      "slice": {
+        "asset": "bubble",
+        "caps": [
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "corners": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "tail": "none",
+      "kerning": 0,
+      "lineSpacing": 2,
+      "horizontalPadding": 14,
+      "verticalPadding": 8
+    }
+  },
+  "bubbleSpacing": 5,
+  "turnSpacing": 16,
+  "wallpaper": "wallpaper",
+  "assets": [
+    {
+      "id": "bubble",
+      "path": "assets/bubble.png",
+      "kind": "bubble"
+    },
+    {
+      "id": "wallpaper",
+      "path": "assets/wallpaper.png",
+      "kind": "wallpaper"
+    }
+  ]
+}

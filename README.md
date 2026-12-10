@@ -1,2 +1,36 @@
-# ecrin-theme-kit
-Official Écrin appearance pack creation toolkit.
+# Écrin Theme Kit
+
+Écrin .ecrin v1 appearance pack authoring toolkit · 美化包制作工具
+
+本仓库仅提供美化包制作协议、离线工具及中性示例，不包含 App、后端或用户数据。无需联网、无需安装第三方 Python 库；使用 Python 3。
+
+## 快速开始
+
+1. 阅读 [FORMAT.md](FORMAT.md) 与 [manifest.schema.json](manifest.schema.json)。
+2. AI 制作者请先阅读 [AGENTS.md](AGENTS.md)。
+3. 创建自己的目录，根目录写 manifest.json，PNG 素材放入 assets/。参考 [Sample A](samples/Sample-A/manifest.json) 和 [Sample B](samples/Sample-B/manifest.json)。
+4. 从本仓库根目录运行：
+
+```sh
+python3 pack_theme.py my-theme my-theme.ecrin
+python3 validate_package.py my-theme.ecrin
+```
+
+打包器自动计算素材 SHA-256，不修改源文件，不覆盖已有输出。仅接受 PNG。最终交付 .ecrin 文件，并在 Écrin 的 Appearance → Theme 中导入，检查 Light / Dark、气泡、字体缩放与壁纸效果。无需重新编译 App。
+
+## 示例与测试
+
+- [Sample A](samples/Sample-A.ecrin)：浅色工程示例。
+- [Sample B](samples/Sample-B.ecrin)：深色工程示例。
+- 两套示例含原创素材、manifest 与可编辑 sources/*.json；不是正式视觉主题。
+
+```sh
+python3 build_samples.py
+python3 test_packages.py
+```
+
+离线通过不代表 iOS 安装或渲染通过。校验器不完整解码 PNG，也不替代 App 的完整 ZIP 检查。不要使用来源不明的素材或包；必须实际导入验收。实际支持以安装的 App 版本为准。
+
+## 授权
+
+当前为私有发布准备稿，授权条款待所有者确认；不代表已开放再分发、修改或商业使用许可。
